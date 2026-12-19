@@ -1,0 +1,5 @@
+gradle.beforeProject { project ->
+    if (project.path == ':capacitor-cordova-android-plugins') {
+        project.ext.cdvPluginPostBuildExtras = []
+    }
+}

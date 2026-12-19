@@ -1,0 +1,9 @@
+/build/*
+!/build/.npmkeep
+
+# Keep local Android signing and install artifacts out of source control.
+*.keystore
+*.jks
+local.properties
+*.apk
+
